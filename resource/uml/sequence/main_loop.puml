@@ -1,0 +1,21 @@
+@startuml
+
+main -> main: get scene file
+
+main -> EventManager: initialize
+main -> Sandbox: initialize
+main -> RenderView: initialize
+
+main --> Sandbox: load scene
+
+group Main Loop: loop until program quit
+	main -> EventManager: update
+
+	EventManager --> Sandbox: register scene events
+
+	main -> Sandbox: update
+	main -> RenderView: update
+
+	Sandbox <-- RenderView: retrieve render objects
+
+@enduml
