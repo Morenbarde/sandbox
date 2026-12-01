@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 # Project name
-project(sdl3-starter)
+project(sandbox)
 
 # Default build type
 if(NOT CMAKE_BUILD_TYPE)
@@ -82,12 +82,5 @@ set(SDL_LIBS SDL3_ttf::SDL3_ttf SDL3_image::SDL3_image SDL3_mixer::SDL3_mixer SD
 add_executable(${CMAKE_PROJECT_NAME} src/main.cpp)
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE ${SRC})
 target_link_libraries(${CMAKE_PROJECT_NAME} PRIVATE ${SDL_LIBS})
-
-
-if(CMAKE_BUILD_TYPE STREQUAL "Debug")
-    # Create Test Executables if in debug mode
-    add_subdirectory(test)
-endif()
-
 
 

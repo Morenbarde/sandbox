@@ -1,17 +1,17 @@
-# sdl3-starter
-This repository defines a simple base for setting up an SDL3 project in a Linux environmet.
+# sandbox
+This repository is a starting point for a physics and game engine that can load, run, and display various scenes.
 
 
 ## Installation
 
-To install with SDL submodules, run:
+This project includes the SDL3 graphics library as submodules. To install with the submodules, run:
 ```
-git clone --recurse-submodules https://github.com/Morenbarde/sdl3-starter.git
+git clone --recurse-submodules https://github.com/Morenbarde/sandbox.git
 cd sdl3-starter
 ```
 
 ## Usage
-This repository is designed to be built with a CMake environment. Modify [CMakeLists.txt](CMakeLists.txt) to change the project name or add any desired executables.
+This repository is designed to be built with a CMake environment.
 
 To generate makefiles, run:
 ```
@@ -24,9 +24,9 @@ cd build
 make
 ```
 
-To run the project, run the generated executable. By default, this will be the project name defined in the CMakeLists.txt file. As is, this will be:
+The executable will be generated in the bin directory.
 ```
-./bin/sdl3-starter
+./bin/sandbox
 ```
 
 If any files are added to the source directory, cmake needs to be run again to detect them. This can be done from the build directory.
@@ -34,4 +34,4 @@ If any files are added to the source directory, cmake needs to be run again to d
 cmake ..
 ```
 
-Building the project will also create several test files which can be used to make sure each of the SDL libraries are linked and working correctly. These are generated in the build/test folder.
+
